@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+   background-image: linear-gradient(
+        45deg,
+        hsl(240deg 100% 20%) 0%,
+        hsl(255deg 100% 23%) 8%,
+        hsl(269deg 100% 25%) 17%,
+        hsl(284deg 100% 28%) 25%,
+        hsl(298deg 100% 30%) 33%,
+        hsl(313deg 100% 33%) 42%,
+        hsl(328deg 100% 35%) 50%,
+        hsl(342deg 100% 38%) 58%,
+        hsl(357deg 100% 40%) 67%,
+        hsl(11deg 100% 43%) 75%,
+        hsl(26deg 100% 45%) 83%,
+        hsl(40deg 100% 48%) 92%,
+        hsl(55deg 100% 50%) 100%
+    );
+}
+
+.container{
+    height:70vh;
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    flex-wrap: wrap;
+}
+.game{
+    height:60vmin; 
+    width:60vmin; 
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap:1rem;
+
+}
+.box{
+    height:18vmin;
+    width:18vmin;
+    border-radius:1rem;
+    border:none;
+    box-shadow:0 0 1rem rgba(0, 0, 0, 0.632);
+    font-size: 8vmin;
+    /* color:rgb(95, 227, 122); */
+    background-color: rgb(255, 254, 254);
+}
+#reset-btn{
+    padding:1rem;
+    font-size:1.25rem;
+    background-color: rgb(74, 20, 69);
+    color:#fff;
+    border-radius: 1rem;
+    border:none;
+}
+#new-btn{
+     padding:1rem;
+    font-size:1.25rem;
+    background-color: rgb(74, 20, 69);
+    color:#fff;
+    border-radius: 1rem;
+    border:none;
+}
+#msg{
+    color:rgb(51, 253, 0);
+    font-size:9vmin;
+}
+.msg-container{
+    height:100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    gap:4rem;
+}
+.hide{
+    display: none;
+}
