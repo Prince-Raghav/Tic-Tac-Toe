@@ -22,7 +22,11 @@ body{
         hsl(55deg 100% 50%) 100%
     );
 }
-
+h1{
+    margin-top: 20px;
+    color:rgb(253, 252, 252);
+    font-size: 2.5rem;
+}
 .container{
     height:70vh;
     display:flex;
@@ -38,22 +42,26 @@ body{
     justify-content:center;
     flex-wrap: wrap;
     gap:1rem;
+    
 
+}
+.box:hover{
+    cursor: pointer;
 }
 .box{
     height:18vmin;
     width:18vmin;
     border-radius:1rem;
     border:none;
-    box-shadow:0 0 1rem rgba(0, 0, 0, 0.632);
+    box-shadow:0 0 1rem rgba(119, 205, 255, 0.632);
     font-size: 8vmin;
-    /* color:rgb(95, 227, 122); */
-    background-color: rgb(255, 254, 254);
+    color:rgb(77, 2, 253);
+    background-color: rgb(231, 158, 0);
 }
 #reset-btn{
     padding:1rem;
     font-size:1.25rem;
-    background-color: rgb(74, 20, 69);
+    background-color: rgb(19, 131, 34);
     color:#fff;
     border-radius: 1rem;
     border:none;
@@ -61,7 +69,7 @@ body{
 #new-btn{
      padding:1rem;
     font-size:1.25rem;
-    background-color: rgb(74, 20, 69);
+    background-color: rgb(206, 160, 201);
     color:#fff;
     border-radius: 1rem;
     border:none;

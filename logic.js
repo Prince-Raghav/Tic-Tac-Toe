@@ -31,7 +31,7 @@ box.forEach((box) =>{
      }
      else {
         box.innerText="X"
-          box.style.color="#21b4e2";
+        //   box.style.color="#5e97d1";
         turnO=true;
      }
      box.disabled=true;
@@ -51,6 +51,15 @@ const disablebox = () =>{
     }
 }
  
+const checkDraw = () => {
+   for(let boxes of box){
+      if(boxes.innerText === ""){
+         return false; // abhi moves bache hain
+      }
+   }
+   return true; // sab filled
+}
+
 const showWinner = ((winner) =>{
      msg.innerText=`Congratulation , Winner is ${winner}`;
      msgcontainer.classList.remove('hide');
@@ -62,14 +71,17 @@ const checkWinner = () =>{
         let pos2=box[pattern[1]].innerText;
         let pos3= box[pattern[2]].innerText;
         if(pos1 !="" && pos2 !="" && pos3!=""){
-           if(pos1===pos2 && pos2===pos3){
-           
-           
+           if(pos1===pos2 && pos2===pos3){        
             showWinner(pos1);
+            return;
            }
         }
             
     };
+    if(checkDraw()){
+        msg.innerText = "Game Draw 😐";
+        msgcontainer.classList.remove('hide');
+    }
 };
 newbtn.addEventListener('click',resetGame);
 resetbtn.addEventListener('click',resetGame);
